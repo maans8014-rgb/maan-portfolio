@@ -1,0 +1,204 @@
+:root {
+  --dark: #0b0b0b;
+  --gray: #1f1f1f;
+  --accent: #5f7cff;
+  --text-light: #cfcfcf;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--dark);
+  color: white;
+  line-height: 1.6;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 10%;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  background: var(--accent);
+  border-radius: 20px;
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10%;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.hero span {
+  color: var(--accent);
+}
+
+.hero p {
+  color: var(--text-light);
+  margin: 20px 0 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.primary {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary {
+  border: 1px solid white;
+  color: white;
+}
+
+/* ===== Services ===== */
+.services {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  padding: 30px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ===== About ===== */
+.about {
+  padding: 80px 20%;
+  text-align: center;
+  color: var(--text-light);
+}
+
+/* ===== CTA ===== */
+.cta {
+  padding: 80px 10%;
+  text-align: center;
+  background: linear-gradient(to right, #5f7cff, #7f91ff);
+  color: white;
+}
+
+.cta h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+/* ===== Contact ===== */
+.contact {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.contact form {
+  max-width: 450px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  background: #111;
+  border: none;
+  padding: 14px;
+  margin-bottom: 15px;
+  color: white;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: var(--accent);
+  border: none;
+  color: white;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== Footer ===== */
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-light);
+  background: #050505;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+}
+
